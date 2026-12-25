@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import SnowfallEffect from "@/components/Snowfall";
+// import SnowfallEffect from "@/components/Snowfall";
 
 export const metadata: Metadata = {
   title: "Dihansi Wickramasinghe | Software Engineer",
@@ -25,7 +25,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {children}
-        <SnowfallEffect />
+        {/* <SnowfallEffect /> */}
       </body>
     </html>
   );

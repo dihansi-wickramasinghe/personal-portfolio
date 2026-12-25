@@ -11,7 +11,6 @@ import Certifications from "@/components/Certifications";
 import Leadership from "@/components/Leadership";
 // import SnowfallEffect from "@/components/Snowfall";
 import Resaerch from "@/components/resaerch";
-
 export default function Home() {
   return (
     <main>
